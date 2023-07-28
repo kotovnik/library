@@ -1,3 +1,23 @@
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../plants/assets/fonts/Inter/static/Inter-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Inter";
+    font-style: bold;
+    font-weight: 700;
+    src: url("../plants/assets/fonts/Inter/static/Inter-Bold.ttf");
+}
+@font-face {
+    font-family: "Forum";
+    font-style: normal;
+    font-weight: 400;
+    src: url("./assets/fonts/Forum/Forum-Regular.ttf");
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
