@@ -18,6 +18,15 @@
     src: url("./assets/fonts/Forum/Forum-Regular.ttf");
 }
 
+:root {
+    --color-white: #FFFFFF;
+    --color-black-sub: #0C0C0E;
+    --color-black: #000000;
+    --color-beige: #BB945F;
+    --color-gray: #8E8E8E;
+    --color-apricot-White: #F5EFD8;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
