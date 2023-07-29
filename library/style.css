@@ -1,22 +1,3 @@
-@font-face {
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 400;
-    src: url("../library/assets/fonts/Inter/static/Inter-Regular.ttf");
-}
-
-@font-face {
-    font-family: 'Inter';
-    font-style: bold;
-    font-weight: 700;
-    src: url("../library/assets/fonts/Inter/static/Inter-Bold.ttf");
-}
-@font-face {
-    font-family: "Forum";
-    font-style: normal;
-    font-weight: 400;
-    src: url("./assets/fonts/Forum/Forum-Regular.ttf");
-}
 
 :root {
     --color-white: #FFFFFF;
@@ -38,6 +19,10 @@
     flex-direction: column;
     justify-content: space-between;
     width: 1440px;
+}
+
+.flex {
+    display: flex;
 }
 
 .flex-wrapper_row {
@@ -82,12 +67,17 @@
     font-weight: 400;
     font-size: 30px;
     line-height: 50px;
-    letter-spacing: 2%;
+    letter-spacing: 0.007em;
     color: var(--color-white);
 }
 
 .header-nav {
-    margin-left: 454px;
+    margin-left: 435px;
+}
+
+.header-nav_ul {
+    margin: 0;
+    padding: 0;
 }
 
 .header-nav__li {
