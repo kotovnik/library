@@ -50,7 +50,7 @@
         flex-wrapper_align-items
         flex-wrapper_padding">
             <h2 class="section__h2">About</h2>
-            <div class="section-about__hr"></div>
+            <div class="section__hr"></div>
             <p class="section-about__p_text">The Brooklyn Library is a free workspace, a large number of books and a cozy coffee shop inside </p>
             <div class="section-wrapper-about_box
             flex-wrapper_row
@@ -74,7 +74,47 @@
                 </div>
             </div>
         </section>
-
+        <section class="section-favorites
+        flex-wrapper_column
+        flex-wrapper_padding">
+            <h2 class="section__h2">Favorites</h2>
+            <div class="section__hr"></div>
+            <h3 class="section__h3">Pick favorites of season</h3>
+            <!-- form>-->
+            <!--<fieldset><legend>Pick favorites of season</legend> -->
+            <div class="section-favorites__wrapper-seasons
+            flex-wrapper_row">
+                <div class="wrapper-season__input_box
+                flex-wrapper_row">
+                    <div class="input-wrapper">
+                        <input type="radio" id="winter" name="season" class="radio_season" value="winter" checked>
+                    </div>
+                        <label class="label_season_bold" for="winter">Winter</label>
+                </div>
+                <div class="wrapper-season__input_box
+                flex-wrapper_row">
+                    <div class="input-wrapper">
+                        <input type="radio" id="spring" name="season" class="radio_season" value="spring">
+                    </div>
+                        <label class="label_season" for="spring">Spring</label>
+                </div>
+                <div class="wrapper-season__input_box
+                flex-wrapper_row">
+                    <div class="input-wrapper">
+                        <input type="radio" id="summer" name="season" class="radio_season" value="summer">
+                    </div>
+                        <label class="label_season" for="summer">Summer</label>
+                </div>
+                <div class="wrapper-season__input_box
+                flex-wrapper_row">
+                    <div class="input-wrapper">
+                        <input type="radio" id="autumn" name="season" class="radio_season" value="autumn">
+                    </div>
+                        <label class="label_season" for="autumn">Autumn</label>
+                </div>
+            </div>
+            
+        </section>
     </main>
     
     <script src="./index.js"></script>
