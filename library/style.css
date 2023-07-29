@@ -19,6 +19,7 @@
     flex-direction: column;
     justify-content: space-between;
     width: 1440px;
+    background-color: var(--color-gray);
 }
 
 .flex {
@@ -62,6 +63,9 @@
 }
 
 .header__h1_text {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
     font-family: 'Forum';
     font-style: normal;
     font-weight: 400;
@@ -142,9 +146,12 @@
 
 .section-about {
     height: 837px;
+    background-color: var(--color-white);
 }
 
 .section__h2 {
+    margin-top: 20px;
+    margin-bottom: 17px;
     font-family: 'Forum';
     font-style: normal;
     font-weight: 400;
@@ -156,10 +163,12 @@
 .section-about__hr {
     width: 50px;
     height: 1px;
-    color: var(--color-black-sub);
+    background-color: var(--color-black-sub);
 }
 
 .section-about__p_text {
+    margin-top: 38px;
+    margin-bottom: 20px;
     font-family: 'Inter';
     font-style: normal;
     font-weight: 400;
@@ -167,4 +176,39 @@
     line-height: 40px;
     letter-spacing: 0;
     color: var(--color-black);
+}
+
+.section-wrapper-about_box {
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.display-none {
+    display: none;
+}
+
+.section-about__box-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+    width: 26px;
+}
+.btn-round-1 {
+    box-sizing: border-box;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    border: 1px solid var(--color-beige);
+    background: var(--color-beige);
+}
+
+.btn-round-2,
+.btn-round-3 {
+    box-sizing: border-box;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    border: 1px solid var(--color-black-sub);
+    background: var(--color-black-sub);
 }
