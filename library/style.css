@@ -19,8 +19,9 @@
     }
 }
 
-html {
+html, body {
     scroll-behavior: smooth;
+    height: 100%;
 }
 
 .body_container-desktop {
@@ -111,6 +112,14 @@ html {
     letter-spacing: 0;
     color: var(--color-white);
     text-decoration: none;
+    transition: 1s;
+}
+
+.header-nav-li__a:hover {
+    cursor: pointer;
+    color: var(--color-beige);
+    text-decoration: underline;
+    transition: 1s;
 }
 
 .icon-profile {
