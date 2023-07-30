@@ -656,3 +656,71 @@ label {
     letter-spacing: 1px;
 }
 
+.footer {
+    height: 250px;
+    background-color: var(--color-black-sub);
+}
+
+.footer-adress {
+    margin-top: 20px;
+    width: 230px;
+    height: 40px;
+}
+
+.footer-adress__p {
+    color: var(--color-white);
+    font-family: "Inter";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+.footer-social {
+    margin-top: 18px;
+}
+
+.footer-social__img {
+    margin-right: 15px;
+}
+
+.footer-time {
+    text-align: right;
+}
+
+.footer-wrapper-right {
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.footer-hr {
+    width: 1400px;
+    height: 1px;
+    background-color: var(--color-white);
+    margin-top: 30px;
+}
+
+.footer-links__text {
+    color: #FFF;
+    text-align: center;
+    font-family: Inter;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 200% */
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.footer-margin-rss{
+    margin-left: 110px;
+}
+
+.wrapper-part2 {
+    margin-top: 33px;
+}
+
+
+
+
+
