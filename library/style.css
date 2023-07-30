@@ -63,20 +63,22 @@
 }
 
 .header__h1_text {
-    display: inline-block;
+    width: 300px;
+    height: 50px;
+    align-items: center;
     margin: 0;
     padding: 0;
     font-family: 'Forum';
     font-style: normal;
     font-weight: 400;
     font-size: 30px;
-    line-height: 50px;
-    letter-spacing: 0.007em;
+    /* line-height: 50px; */
+    letter-spacing: 0.016em;
     color: var(--color-white);
 }
 
 .header-nav {
-    margin-left: 435px;
+    margin-left: 415px;
 }
 
 .header-nav_ul {
