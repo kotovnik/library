@@ -443,3 +443,53 @@
 .wrapper-menu-box-left {
     width: 441px;
 }
+
+.section-contacts {
+    height: 575px;
+    background-color: var(--color-white);
+}
+
+.contacts-wrapper-text {
+    text-align: left;
+}
+
+.contacts-wrapper {
+    margin-top: 36px;
+}
+
+.contacts-wrapper-map {
+    margin-right: 0;
+    width: 696px;
+    height: 414px;
+}
+
+.contacts__p-text-bold {
+    margin-bottom: 20px;
+    color: var(--color-black);
+    font-family: "Inter";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 200% */
+    letter-spacing: 2px;
+    text-transform: capitalize;
+}
+
+.contacts__p-text {
+    color: var(--color-black);
+    font-family: "Inter";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 200% */
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
+.wrapper-tel {
+    margin-top: 40px;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
