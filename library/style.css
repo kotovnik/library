@@ -785,6 +785,15 @@ label {
     text-decoration: none;
 }
 
+.footer-adress__time {
+    color: var(--color-white);
+    font-family: "Inter";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+}
+
 .footer-adress__p {
     color: var(--color-white);
     font-family: "Inter";
@@ -832,6 +841,18 @@ label {
     height: 1px;
     background-color: var(--color-white);
     margin-top: 30px;
+}
+
+.footer-links__year {
+    color: #FFF;
+    text-align: center;
+    font-family: Inter;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 200% */
+    letter-spacing: 2px;
+    text-decoration: none;
 }
 
 .footer-links__text {
