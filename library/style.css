@@ -782,6 +782,7 @@ label {
     margin-top: 20px;
     width: 230px;
     height: 40px;
+    text-decoration: none;
 }
 
 .footer-adress__p {
@@ -793,6 +794,12 @@ label {
     line-height: 20px;
 }
 
+.footer-adress__p:hover {
+    cursor: pointer;
+    color: var(--color-beige);
+    transition: 1s;
+} 
+
 .footer-social {
     padding-left: 0;
     margin-top: 18px;
@@ -800,6 +807,15 @@ label {
 
 .footer-social__img {
     margin-right: 15px;
+    color: #F5EFDB;
+    transition: 1s;
+}
+
+.footer-social__img:hover {
+    cursor: pointer;
+    transition: 1s;
+    background-color: var(--color-beige);
+    border-radius: 5px;
 }
 
 .footer-time {
@@ -828,6 +844,13 @@ label {
     line-height: 40px; /* 200% */
     letter-spacing: 2px;
     text-decoration: none;
+    transition: 1s;
+}
+
+.footer-links__text:hover {
+    cursor: pointer;
+    color: var(--color-beige);
+    transition: 1s;
 }
 
 .footer-margin-rss{
