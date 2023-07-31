@@ -391,6 +391,31 @@ html, body {
     font-weight: 700;
     line-height: normal;
     letter-spacing: 1px;
+    transition: 1s;
+}
+
+.box_books-card_button:hover {
+    cursor: pointer;
+    border: 1px solid var(--color-beige);
+    background-color: var(--color-beige);
+    transition: 1s;
+}
+
+.box_books-card_button-own {
+    margin-top: auto;
+    margin-bottom: 0;
+    width: 75px;
+    height: 30px;
+    border: 1px solid var(--color-beige);
+    background-color: var(--color-white);
+    color: var(--color-beige);
+    text-align: center;
+    font-family: "Inter";
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
 }
 
 .box_books-card__img {
@@ -500,6 +525,19 @@ html, body {
     height: 414px;
 }
 
+.contacts__p-text-bold-post {
+    margin-bottom: 20px;
+    color: var(--color-black);
+    font-family: "Inter";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 200% */
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
 .contacts__p-text-bold {
     margin-bottom: 20px;
     color: var(--color-black);
@@ -510,6 +548,14 @@ html, body {
     line-height: 40px; /* 200% */
     letter-spacing: 2px;
     text-transform: capitalize;
+    text-decoration: none;
+    transition: 1s;
+}
+
+.contacts__p-text-bold:hover {
+    cursor: pointer;
+    color: var(--color-beige);
+    transition: 1s;
 }
 
 .contacts__p-text {
@@ -522,6 +568,25 @@ html, body {
     letter-spacing: 2px;
     text-transform: capitalize;
     text-decoration: none;
+}
+
+.contacts__p-text-tel {
+    color: var(--color-black);
+    font-family: "Inter";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 200% */
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    text-decoration: none;
+    transition: 1s;
+}
+
+.contacts__p-text-tel:hover {
+    cursor: pointer;
+    color: var(--color-beige);
+    transition: 1s;
 }
 
 .wrapper-tel {

@@ -85,8 +85,6 @@
             <h2 class="section__h2">Favorites</h2>
             <div class="section__hr"></div>
             <h3 class="section__h3">Pick favorites of season</h3>
-            <!-- form>-->
-            <!--<fieldset><legend>Pick favorites of season</legend> -->
             <div class="section-favorites__wrapper-seasons
             flex-wrapper_row">
                 <div class="wrapper-season__input_box
@@ -173,7 +171,7 @@
                         <h4 class="box_books-card_h4">THE LAST QUEEN</h4>
                         <p class="box_books-card_p">By Clive Irving</p>
                         <p class="box_books-card_p-text">A timely and revelatory new biography of Queen Elizabeth (and her family) exploring how the Windsors have evolved and thrived as the modern world has changed around them.</p>
-                        <button class="box_books-card_button">Buy</button>
+                        <button class="box_books-card_button-own" disabled>Own</button>
                     </div>
                     <img class="box_books-card__img" src="./assets/img/the-last-queen-4.png" alt="cackle">
                 </div>
@@ -297,12 +295,14 @@
                     <p class="contacts__p-text-bold">For all Library inquiries:</p>
                     <div class="wrapper-tel
                     flex-wrapper_column">
-                        <p class="contacts__p-text">Please call <a class="contacts__p-text" href=”tel:(617)730-2370>(617) 730-2370</a></p>
-                        <p class="contacts__p-text">For TTY service, please call <a class="contacts__p-text" href=”tel:(617)730-2370>(617) 730-2370</a></p>
-                        <p class="contacts__p-text">Putterham Library: <a class="contacts__p-text" href=”tel:(617)730-2385>(617) 730-2385</a></p>
+                        <p class="contacts__p-text">Please call <a class="contacts__p-text-tel" href=”tel:(617)730-2370>(617) 730-2370</a></p>
+                        <p class="contacts__p-text">For TTY service, please call <a class="contacts__p-text-tel" href=”tel:(617)730-2370>(617) 730-2370</a></p>
+                        <p class="contacts__p-text">Putterham Library: <a class="contacts__p-text-tel" href=”tel:(617)730-2385>(617) 730-2385</a></p>
                     </div>
-                    <p class="contacts__p-text-bold">Senior Staff</p>
-                    <p class="contacts__p-text">Library Director: <span class="contacts__p-text-bold">Amanda Hirst</span></p>
+                    <p class="contacts__p-text-bold-post">Senior Staff</p>
+                    <!--  AmandaHirst@gmail.com -->
+                    <!-- <p><a href="mailto:AmandaHirst@gmail.com">Amanda Hirst</a></p> -->
+                    <p class="contacts__p-text">Library Director: <span><a href="mailto:AmandaHirst@gmail.com" class="contacts__p-text-bold">Amanda Hirst</a></span></p>
                 </div>
                 <img class="contacts-wrapper-map" src="./assets/img/map-contacts.png" alt="map">
             </div>
