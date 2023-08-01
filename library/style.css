@@ -319,8 +319,15 @@ html, body {
     font-style: normal;
     font-weight: 400;
     line-height: normal;
+    transition: 1s;
+    cursor: pointer;
 }
-
+/* !!!!! */
+.radio_season:checked + .label_season {
+    font-weight: 700;
+    transition: 1s ease-out;
+}
+/* !!!!! */
 .input-wrapper-box:checked + .label_season {
     font-weight: 700;
     transition: 1s ease-out;
