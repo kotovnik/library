@@ -127,6 +127,13 @@ html, body {
     width: 28px;
 }
 
+.icon-profile:hover {
+    cursor: pointer;
+    background-color: var(--color-beige);
+    border-radius: 50%;
+    transition: 1s;
+}
+
 .section-welcome {
     height: 600px;
     background-image: url('./assets/img/Welcome.png');
