@@ -272,34 +272,28 @@ html, body {
 }
 
 .section-favorites__wrapper-seasons {
-    margin-top: 40px;
+    margin-top: 38px;
+    gap: 173px;
+}
+/* 
+.input-box {
+    width: 120px;
+} */
+
+.summer {
+    margin-left: -10px;
+}
+
+.autumn {
+    margin-left: 6px;
 }
 
 .input-wrapper {
     display: flex;
     flex-direction: row;
-    width: 116px;
-    height: 24px;
-    margin-right: 79px;
-    align-self: center;
-}
-
-.input-wrapper-box {
-    display: flex;
-    align-self: center;
-    width: 220px;
-    height: 20px;
-}
-
-.input-wrapper:hover .radio_season {
-    cursor: pointer;
-    accent-color: var(--color-beige);
-    transition: 1s ease-out;
-}
-
-.input-wrapper:hover .label_season {
-    font-weight: 700;
-    transition: 1s ease-out;
+    padding: 5px 0;
+    height: 25px;
+    width: 25px;
 }
 
 .radio_season {
@@ -308,10 +302,11 @@ html, body {
     height: 15px;
     accent-color: var(--color-black);
     margin: 0;
-    transition: 1s ease-out;
+    transition: 1s;
 }
 
 .label_season {
+    align-self: center;
     margin-left: 20px;
     color: var(--color-black);
     font-family: "Inter";
@@ -323,28 +318,16 @@ html, body {
     cursor: pointer;
 }
 /* !!!!! */
+
+.input-wrapper:hover .label_season {
+    cursor: pointer;
+    color: var(--color-gray);
+    transition: 1s;
+}
+
 .radio_season:checked + .label_season {
     font-weight: 700;
-    transition: 1s ease-out;
-}
-/* !!!!! */
-.input-wrapper-box:checked + .label_season {
-    font-weight: 700;
-    transition: 1s ease-out;
-}
-
-input:checked + .label{
-    font-weight: 700;
-}
-
-.label_season_bold {
-    margin-left: 20px;
-    color: var(--color-black);
-    font-family: "Inter";
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: normal;
+    transition: 1s;
 }
 
 .box_books-card {
