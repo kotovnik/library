@@ -794,6 +794,7 @@ label {
     font-weight: 700;
     line-height: normal;
     letter-spacing: 1px;
+    transition: 1s;
 }
 
 .login-card__button:hover {
