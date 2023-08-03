@@ -300,6 +300,7 @@ html, body {
     padding: 5px 0;
     height: 25px;
     width: 25px;
+    cursor: pointer;
 }
 
 .input-wrapper:hover {
