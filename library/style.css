@@ -30,7 +30,8 @@ html, body {
     padding: 0;
     flex-direction: column;
     justify-content: space-between;
-    width: 1440px;
+    max-width: 1440px;
+    width: 100%;
     background-color: var(--color-gray);
 }
 
@@ -178,7 +179,9 @@ html, body {
 /* WELCOME */
 .section-welcome {
     height: 600px;
-    background-image: url('./assets/img/Welcome.png');
+    /* background-image: url('./assets/img/Welcome.png'); */
+    background-image: url(./assets/img/Welcome.png);
+    /* background-size: auto; */
 }
 
 .overlay {
@@ -211,7 +214,7 @@ html, body {
 
 /* ABOUT */
 .section-about {
-    height: 837px;
+    min-height: 837px;
     background-color: var(--color-white);
 }
 
@@ -237,6 +240,7 @@ html, body {
 .section-about__p {
     margin-top: 38px;
     margin-bottom: 20px;
+    text-align: center;
     font-family: 'Inter';
     font-style: normal;
     font-weight: 400;
@@ -255,12 +259,20 @@ html, body {
     display: none;
 }
 
+.about-img {
+    max-width: 100%;
+}
+
 .section-about-box-pagination {
     display: flex;
     align-items: center;
     justify-content: center;
     height: 26px;
     width: 26px;
+}
+
+.box-pagination-4-5 {
+    display: none;
 }
 
 .btn-round-1,
@@ -297,7 +309,7 @@ html, body {
 
 /* FAVORITES */
 .section-favorites {
-    height: 1440px;
+    min-height: 1440px;
     background-color: var(--color-white);
 }
 
@@ -502,7 +514,7 @@ html, body {
 
 /* COFFEE-SHOP */
 .section-coffee-shop {
-    height: 841px;
+    min-height: 841px;
     background-color: var(--color-white);
 }
 
@@ -582,7 +594,7 @@ html, body {
 
 /* CONTACTS */
 .section-contacts {
-    height: 575px;
+    min-height: 575px;
     background-color: var(--color-white);
 }
 
@@ -596,8 +608,8 @@ html, body {
 
 .contacts-wrapper-map {
     margin-right: 0;
-    width: 696px;
-    height: 414px;
+    max-width: 696px;
+    max-height: 414px;
 }
 
 .contacts__p-text-bold-post {
@@ -673,7 +685,7 @@ html, body {
 
 /* DIGITAL-CARDS */
 .section-digital-cards {
-    height: 614px;
+    min-height: 614px;
     background-color: var(--color-white);
 }
 
@@ -683,7 +695,7 @@ html, body {
 
 .wrapper-check-card {
     display: flex;
-    width: 600px;
+    max-width: 600px;
     justify-content: center;
     text-align: center;
 }
@@ -788,7 +800,7 @@ label {
 
 .wrapper-login-card {
     display: flex;
-    width: 614px;
+    max-width: 614px;
     justify-content: right;
     text-align: right;
 }
@@ -806,7 +818,7 @@ label {
 .login-card__p-text {
     align-self: flex-end;
     margin-top: 36px;
-    width: 460px;
+    max-width: 460px;
     height: 120px;
     color: var(--color-black);
     text-align: right;
@@ -854,7 +866,7 @@ label {
 
 
 /* FOOTER */
-.footer {
+.footer-wrapper {
     height: 250px;
     background-color: var(--color-black-sub);
 }
@@ -902,6 +914,10 @@ label {
     transition: 1s;
 }
 
+.footer-social__li {
+    list-style-type: none;
+}
+
 .footer-social__img:hover {
     cursor: pointer;
     transition: 1s;
@@ -919,7 +935,7 @@ label {
 }
 
 .footer-hr {
-    width: 1400px;
+    max-width: 1400px;
     height: 1px;
     background-color: var(--color-white);
     margin-top: 30px;
@@ -964,7 +980,159 @@ label {
     margin-top: 33px;
 }
 
+@media screen and (min-width: 639px) and (max-width: 780px) {
+    /* WELCOME */
+    .section-welcome {
+        background-image: url(./assets/img/Welcome768.png);
+    }
+}
 
+@media screen and (min-width: 639px) and (max-width: 740px) {
+    .section-favorites-wrapper-seasons {
+        gap: 120px;
+    }
+    .contacts-wrapper-map {
+        margin-right: 0;
+        width: 95%;
+        height: 95%;
+    }
+}
 
+@media screen and (min-width: 1025px) and (max-width: 1439px) {
+    .header-nav_margin {
+        margin-left: 0;
+    }
+    /* ABOUT */
+    .section-about {
+        min-height: 837px;
+    }
 
+    .section-about_flex-row {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
+    .wrapper-books-card_flex-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section-about-container-img {
+        max-width: 1400px;
+    }
+
+    .about-img {
+        max-width: 100%;
+    }
+}
+
+@media screen and (min-width: 639px) and (max-width: 1040px) {
+    .body_container-desktop {
+        min-height: 100vh;
+        margin: 0 auto;
+        padding: 0;
+        flex-direction: column;
+        justify-content: space-between;
+        max-width: 1024px;
+        width: 100%;
+        background-color: var(--color-gray);
+    }
+    /* HEADER */
+    .header__icon-profile {
+        margin-right: 40px;
+    }
+    .header-nav_margin {
+        display: none;
+    }
+
+    /* ABOUT */
+    .section-about-container-img {
+        margin-bottom: 20px;
+    }
+    
+    .box-pagination-4-5 {
+        display: flex;
+    }
+    .about-img-2-3 {
+        display: none;
+    }
+    /* FAVORITES */
+    .section-favorites {
+        padding-top: 20px;
+    }
+    .section__hr_margin-left {
+        margin-left: 20px;
+        margin-top: 4px;
+    }
+    .wrapper-books-card_flex-row {
+        flex-direction: column;
+    }
+    .container-books-card {
+        align-self: center;
+    }
+
+    /* COFFEE-SHOP */
+    .section-coffee-shop {
+        padding-top: 40px;
+    }
+    .section-coffee-shop_flex-padding {
+        padding-left: 19px;
+        padding-right: 19px;
+    }
+
+    .wrapper-menu_flex-row {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* CONTACTS */
+    .section-contacts {
+        padding-top: 40px;
+    }
+    .contacts-wrapper_flex-row {
+        flex-direction: column;
+    }
+    .contacts-wrapper {
+        margin-top: 40px;
+    }
+    .contacts-wrapper-map {
+        margin-top: 100px;
+        align-self: center;
+    }
+
+    /* DIGITAL-CARDS */
+    .section-digital-cards {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .wrapper-digital-cards_flex-row {
+        flex-direction: column;
+    }
+    .wrapper-check-card {
+        align-self: center;
+    }
+    .wrapper-login-card {
+        margin-top: 25px;
+        align-self: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .login-card__p-text {
+        align-self: center;
+        text-align: center;
+        margin-top: 36px;
+        max-width: 560px;
+        height: 120px;
+    }
+    
+    .wrapper-button {
+        margin-top: 0;
+        align-self: center;
+        gap: 20px;
+    }
+
+    /* FOOTER */
+    .footer-margin-rss {
+        margin-left: 55px;
+    }
+}
