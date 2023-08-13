@@ -20,106 +20,128 @@
     <link rel="manifest" href="./assets/favicon_io/site.webmanifest">
 </head>
 <body class="body_container-desktop">
-    <header class="header
-    flex-wrapper_row
-    flex-wrapper_align-items
-    flex-wrapper_padding
-    flex-wrapper_space-between">
-        <h1 class="header__h1_text flex-wrapper_row">Brooklyn  Public  Library</h1>
-        <nav class="header-nav
-        flex">
-            <ul class="header-nav_ul 
-            flex-wrapper_row">
-                <li class="header-nav__li"><a href="#about" class="header-nav-li__a">About</a></li>
-                <li class="header-nav__li"><a href="#favorites" class="header-nav-li__a">Favorites</a></li>
-                <li class="header-nav__li"><a href="#coffee-shop" class="header-nav-li__a">Coffee shop</a></li>
-                <li class="header-nav__li"><a href="#contacts" class="header-nav-li__a">Contacts</a></li>
-                <li class="header-nav__li"><a href="#library-card" class="header-nav-li__a">Library Card</a></li>
+
+    <!-- HEADER -->
+    <header class="header-wrapper
+    header-wrapper_flex-row
+    header-wrapper_flex-align-items
+    header-wrapper_padding
+    header-wrapper_space-between">
+        <h1 class="header__h1_text h1_flex-row">Brooklyn  Public  Library</h1>
+        <nav class="nav-menu header-nav_margin">
+            <ul class="header-ul 
+            header-ul_flex-row">
+                <li class="header-li"><a href="#about" class="header-li__a">About</a></li>
+                <li class="header-li"><a href="#favorites" class="header-li__a">Favorites</a></li>
+                <li class="header-li"><a href="#coffee-shop" class="header-li__a">Coffee shop</a></li>
+                <li class="header-li"><a href="#contacts" class="header-li__a">Contacts</a></li>
+                <li class="header-li"><a href="#library-card" class="header-li__a">Library Card</a></li>
             </ul>
         </nav>
-        <img class="icon-profile" src="./assets/svg/icon_profile.svg" alt="icon-profile">    
+        <!-- <div class="header-icon-burger-wrapper"> -->
+            <img class="header__icon-profile" src="./assets/svg/icon_profile.svg" alt="icon-profile">    
+            <div class="humburger-menu">
+                <span class="humburger-span span-1"></span>
+                <span class="humburger-span span-2"></span>
+                <span class="humburger-span span-3"></span>
+            </div>
+        <!-- </div> -->
     </header>
     <main class="main">
+
+        <!-- WELCOME -->
         <section class="section-welcome">
             <div class="overlay"></div>
             <div class="section-welcome__wrapper
-            flex-wrapper_row
-            flex-wrapper_center
-            flex-wrapper_align-items
+            section-welcome_flex-row
+            section-welcome_flex-center
+            section-welcome_flex-align-items-center
             section-welcome__background">
-                <h3 class="section-welcome__h3-title">WELCOME<br> TO THE BROOKLYN<br> LIBRARY</h3>
+                <h3 class="section-welcome__h3">WELCOME<br> TO THE BROOKLYN<br> LIBRARY</h3>
             </div>
         </section>
+
+        <!-- ABOUT -->
         <section class="section-about
-        flex-wrapper_column
-        flex-wrapper_align-items
-        flex-wrapper_padding" id="about">
+        section-about_flex-column
+        section-about_flex-align-items-center
+        section-about_flex-padding" id="about">
             <h2 class="section__h2">About</h2>
             <div class="section__hr"></div>
-            <p class="section-about__p_text">The Brooklyn Library is a free workspace, a large number of books and a cozy coffee shop inside </p>
-            <div class="section-wrapper-about_box
-            flex-wrapper_row
-            flex-wrapper_space-between">
-                <img src="./assets/img/image-library-1.png" alt="librarian">
-                <img src="./assets/img/image-library-2.png" alt="busts of writers">
-                <img src="./assets/img/image-library-3.png" alt="bookshelves">
+            <p class="section-about__p">The Brooklyn Library is a free workspace, a large number of books and a cozy coffee shop inside </p>
+            <div class="section-about-container-img
+            section-about_flex-row
+            section-about_flex-space-between">
+                <img src="./assets/svg/arrow-left.svg" alt="arrow-left" class="about__arrow-left">
+                <img class="about-img" src="./assets/img/image-library-1.png" alt="librarian">
+                <img class="about-img about-img-2-3" src="./assets/img/image-library-2.png" alt="busts of writers">
+                <img class="about-img about-img-2-3" src="./assets/img/image-library-3.png" alt="bookshelves">
                 <img class="display-none" src="./assets/img/image-library-4.png" alt="bookshelves">
                 <img class="display-none" src="./assets/img/image-library-5.png" alt="bookshelves">   
+                <img src="./assets/svg/arrow-right.svg" alt="arrow-right" class="about__arrow-right">
             </div>
-            <div class="section-about__wrapper-pagination
-            flex-wrapper_row">
-                <div class="section-about__box-pagination">
+            <div class="section-about-container-pagination
+            section-about-container-pagination_flex-row">
+                <div class="section-about-box-pagination">
                     <input type="button" class="btn-round-1" value="1">
                 </div>
-                <div class="section-about__box-pagination">
+                <div class="section-about-box-pagination">
                     <input type="button" class="btn-round-2" value="2">
                 </div>
-                <div class="section-about__box-pagination">
+                <div class="section-about-box-pagination">
+                    <input type="button" class="btn-round-3" value="3">
+                </div>
+                <div class="section-about-box-pagination box-pagination-4-5">
+                    <input type="button" class="btn-round-3" value="3">
+                </div>
+                <div class="section-about-box-pagination box-pagination-4-5">
                     <input type="button" class="btn-round-3" value="3">
                 </div>
             </div>
         </section>
+
+        <!-- FAVORITES -->
         <section class="section-favorites
-        flex-wrapper_column
-        flex-wrapper_padding" id="favorites">
-            <h2 class="section__h2">Favorites</h2>
-            <div class="section__hr"></div>
-            <h3 class="section__h3">Pick favorites of season</h3>
-            <div class="section-favorites__wrapper-seasons
-            flex-wrapper_row">
+        section-favorites_flex-column
+        section-favorites_flex-padding" id="favorites">
+            <h2 class="section__h2 section__h2_padding-left">Favorites</h2>
+            <div class="section__hr section__hr_margin-left"></div>
+            <h3 class="section-favorites__h3">Pick favorites of season</h3>
+            <div class="section-favorites-wrapper-seasons
+            section-favorites-wrapper-seasons_flex-row">
                     <div class="input-box">
-                        <div class="input-wrapper">
+                        <div class="season-input-wrapper">
                             <input type="radio" id="winter" name="season" class="radio_season" value="winter" checked>
                             <label class="label_season" for="winter">Winter</label>
                         </div>
                     </div>
                     <div class="input-box">
-                        <div class="input-wrapper">
+                        <div class="season-input-wrapper">
                             <input type="radio" id="spring" name="season" class="radio_season" value="spring">
                             <label class="label_season" for="spring">Spring</label>
                         </div>
                     </div>
                     <div class="input-box">
-                        <div class="input-wrapper
+                        <div class="season-input-wrapper
                         summer">
                             <input type="radio" id="summer" name="season" class="radio_season" value="summer">
                             <label class="label_season" for="summer">Summer</label>
                         </div>
                     </div>
                     <div class="input-box">
-                        <div class="input-wrapper
+                        <div class="season-input-wrapper
                         autumn">
                             <input type="radio" id="autumn" name="season" class="radio_season" value="autumn">
                             <label class="label_season" for="autumn">Autumn</label>
                         </div>
                     </div>
             </div>
-            <div class="div-wrapper_books-picks
-            flex-wrapper_row
-            flex-wrapper_space-between">
-                <div class="box_books-card
+            <div class="wrapper-books-card
+            wrapper-books-card_flex-row
+            wrapper-books-card_flex-space-between">
+                <div class="container-books-card
                 flex-wrapper_row">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -130,9 +152,9 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/the-book-eaters-1.png" alt="the book eaters">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -144,12 +166,12 @@
                     <img class="box_books-card__img" src="./assets/img/cackle-2.png" alt="cackle">
                 </div>
             </div>
-            <div class="div-wrapper_books-picks
-            flex-wrapper_row
-            flex-wrapper_space-between">
-                <div class="box_books-card
+            <div class="wrapper_books-card
+            wrapper-books-card_flex-row
+            wrapper-books-card_flex-space-between">
+                <div class="container-books-card
                 flex-wrapper_row">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -160,9 +182,9 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/dante-3.png" alt="dante">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -173,10 +195,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/the-last-queen-4.png" alt="cackle">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -187,10 +209,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/stephen-king.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -201,10 +223,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/carry-book.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -215,10 +237,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/days-book.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -229,10 +251,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/dominicana.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -243,10 +265,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/crude.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -257,10 +279,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/surfing.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -271,10 +293,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/museum.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -285,10 +307,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/shark.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -299,10 +321,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/conversation.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -311,12 +333,12 @@
                         <p class="box_books-card_p-text">The harrowing story of an ordinary American and a principled Naval officer who, horrified by the burning of Smyrna, led an extraordinary rescue effort that saved a quarter of a million refugees from the Armenian Genocide</p>
                         <button class="box_books-card_button">Buy</button>
                     </div>
-                    <img class="box_books-card__img" src="./assets/img/great-fire.png" alt="the-body">
+                    <img class="books-card__img" src="./assets/img/great-fire.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -327,10 +349,10 @@
                     </div>
                     <img class="box_books-card__img" src="./assets/img/rickey.png" alt="the-body">
                 </div>
-                <div class="box_books-card
+                <div class="container-books-card
                 flex-wrapper_row
                 display-none">
-                    <div class="box_books-card_description
+                    <div class="books-card_description
                     flex-wrapper_column">
                         <h3 class="box_books-card_h3">Staff Picks</h3>
                         <div class="box_books-card__hr"></div>
@@ -343,16 +365,18 @@
                 </div>
             </div>
         </section>
+
+        <!-- COFFEE-SHOP -->
         <section class="section-coffee-shop
-        flex-wrapper_column
-        flex-wrapper_padding" id="coffee-shop">
-            <h2 class="section__h2">Coffee Shop</h2>
-            <div class="section__hr"></div>
+        section-coffee-shop_flex-column
+        section-coffee-shop_flex-padding" id="coffee-shop">
+            <h2 class="section__h2 section__h2_padding-left">Coffee Shop</h2>
+            <div class="section__hr section-coffee__hr_margin-left"></div>
             <p class="section-coffee-shop__p-text">In our library, we have of cozy coffee shop, welcoming in customers with frothy cappuccinos and friendly conversation. 
                 You can get a favorite book and read in coffee shop. our barista to cook you best coffee, and also you can try desserts from bakery.</p>
             <div class="wrapper-menu
-            flex-wrapper_row
-            flex-wrapper_space-between">
+            wrapper-menu_flex-row
+            wrapper-menu_flex-space-between">
                 <div class="wrapper-menu-box
                 wrapper-menu-box-left
                 flex-wrapper_column">
@@ -449,14 +473,16 @@
                 </div>
             </div>
         </section>
+
+        <!-- CONTACTS -->
         <section class="section-contacts
-        flex-wrapper_padding
-        flex-wrapper_column" id="contacts">
+        section-contacts_flex-column
+        section-contacts_flex-padding" id="contacts">
             <h2 class="section__h2">Our Contacts</h2>
             <div class="section__hr"></div>
             <div class="contacts-wrapper
-            flex-wrapper_row
-            flex-wrapper_space-between">
+            contacts-wrapper_flex-row
+            contacts-wrapper_flex-space-between">
                 <div class="contacts-wrapper-text">
                     <p class="contacts__p-text-bold">For all Library inquiries:</p>
                     <div class="wrapper-tel
@@ -466,26 +492,26 @@
                         <p class="contacts__p-text">Putterham Library: <a class="contacts__p-text-tel" href='tel:6177302385'>(617) 730-2385</a></p>
                     </div>
                     <p class="contacts__p-text-bold-post">Senior Staff</p>
-                    <!--  AmandaHirst@gmail.com -->
-                    <!-- <p><a href="mailto:AmandaHirst@gmail.com">Amanda Hirst</a></p> -->
                     <p class="contacts__p-text">Library Director: <span><a href="mailto:AmandaHirst@gmail.com" class="contacts__p-text-bold">Amanda Hirst</a></span></p>
                 </div>
                 <img class="contacts-wrapper-map" src="./assets/img/map-contacts.png" alt="map">
             </div>
         </section>
+
+        <!-- DIGITAL-CARDS -->
         <section class="section-digital-cards
-        flex-wrapper_padding
-        flex-wrapper_column" id="library-card">
+        section-digital-cards_flex-padding
+        section-digital-cards_flex-column" id="library-card">
             <h2 class="section__h2">Digital Library Cards</h2>
             <div class="section__hr"></div>
             <div class="wrapper-digital-cards
-            flex-wrapper_row
-            flex-wrapper_space-between">
+            wrapper-digital-cards_flex-row
+            wrapper-digital-cards_flex-space-between">
                 <div class="wrapper-check-card
                 flex-wrapper_column">
                     <p class="check-card__p">Find your Library card</p>
-                    <div class="box-check-card">
-                        <div class="box-check-card__box">
+                    <div class="conteiner-check-card">
+                        <div class="box-check-card">
                             <p class="box-check-card__p">Brooklyn Public Library</p>
                             <form class="box-check__form">
                                 <label for="name"></label>
@@ -512,9 +538,11 @@
             </div>
         </section>
     </main>
-    <footer class="footer
-    flex-wrapper_padding
-    flex-wrapper_column">
+
+    <!-- FOOTER -->
+    <footer class="footer-wrapper
+    footer-wrapper_flex-padding
+    footer-wrapper_flex-column">
         <div class="wrapper-part1
         flex-wrapper_space-between
         flex-wrapper_row">
