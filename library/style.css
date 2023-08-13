@@ -178,6 +178,9 @@ html, body {
     transition: 1s;
 }
 
+.humburger-menu {
+    display: none;
+}
 
 /* WELCOME */
 .section-welcome {
@@ -1076,13 +1079,88 @@ label {
         width: 100%;
         background-color: var(--color-gray);
     }
+
     /* HEADER */
+    .header-icon-burger-wrapper {
+        display: flex;
+        flex-direction: row;
+        width: 114px;
+    }
+
     .header__icon-profile {
         margin-right: 40px;
     }
-    .header-nav_margin {
-        display: none;
+
+    /* NAVIGATION */
+    
+    .header__h1_text {
+        margin-left: 0;
     }
+    .nav-menu {
+        display: block;
+        position: absolute;
+        top: 90px;
+        right: 0;
+        background: var(--color-black-sub);
+        width: 332px;
+        height: 480px;
+        margin-left: 0;
+        padding-bottom: 100px;
+        transform: translateX(100%);
+        transition: transform 0.5s;
+    }
+    .nav-menu.active {
+        transform: translateX(0);
+    }
+    /* .header-nav-active {
+        right: 0;
+    } */
+
+    .header-ul {
+        justify-content: space-between;
+        height: 380px;
+        align-items: center;
+        /* gap: 30px; */
+    }
+
+    .header-ul_flex-row {
+        flex-direction: column;
+    }
+    .header-li {
+        padding-left: 0;
+    }
+
+    .humburger-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        width: 45px;
+        height: 20px;
+        cursor: pointer;
+        z-index: 2;
+        margin-right: 0;
+        /* !!!! */
+        /* overflow: hidden; */
+    }
+
+    .humburger-span {
+        width: 100%;
+        height: 2px;
+        background: var(--color-white);
+        margin: -1px 0;
+        z-index: 15;
+        transition: all 0.6s ease-in-out;
+        /* !!!! */
+    }
+    
+    .burger-span:nth-of-type(2) {
+        top: calc(35px - 5px);
+    }
+    .burger-span:nth-of-type(3) {
+        top: calc(35px + 5px);
+    }
+
 
     /* ABOUT */
     .section-about-container-img {
