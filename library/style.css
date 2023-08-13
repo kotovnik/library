@@ -1136,16 +1136,16 @@ label {
     
     .humburger-menu.active .span-1 {
         transform: rotate(-45deg) translate(-16px, 5px);
-        /* margin-left: 20px;
-        margin-right: -10px; */
+        margin-left: 20px;
+        margin-right: -10px;
     }
     .humburger-menu.active .span-2 {
         opacity: 0;
     }
     .humburger-menu.active .span-3 {
         transform: rotate(45deg) translate(-6px, 0px);
-        /* margin-left: 20px;
-        margin-right: -10px; */
+        margin-left: 20px;
+        margin-right: -10px;
     }
     
 
