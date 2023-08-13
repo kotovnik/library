@@ -1084,12 +1084,14 @@ label {
     .header-icon-burger-wrapper {
         display: flex;
         flex-direction: row;
+        justify-content: space-between;
         width: 114px;
     }
 
-    .header__icon-profile {
+    /* .header__icon-profile {
         margin-right: 40px;
-    }
+        
+    } */
 
     /* NAVIGATION */
     
@@ -1154,13 +1156,19 @@ label {
         /* !!!! */
     }
     
-    .burger-span:nth-of-type(2) {
-        top: calc(35px - 5px);
+    .humburger-menu.open .span-1 {
+        transform: rotate(-45deg) translate(-16px, 5px);
+        /* margin-left: 20px;
+        margin-right: -10px; */
     }
-    .burger-span:nth-of-type(3) {
-        top: calc(35px + 5px);
+    .humburger-menu.open .span-2 {
+        opacity: 0;
     }
-
+    .humburger-menu.open .span-3 {
+        transform: rotate(45deg) translate(-6px, 0px);
+        /* margin-left: 20px;
+        margin-right: -10px; */
+    }
 
     /* ABOUT */
     .section-about-container-img {
