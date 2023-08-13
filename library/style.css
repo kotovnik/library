@@ -24,6 +24,10 @@ html, body {
     height: 100%;
 }
 
+/* body {
+    overflow-y: hidden;
+} это при js полосу прокрутки нужно добавить и убрать при открытии и закрытии меню */
+
 .body_container-desktop {
     min-height: 100vh;
     margin: 0 auto;
@@ -131,7 +135,7 @@ html, body {
 
 .header-nav_margin {
     display: flex;
-    margin-left: 415px;
+    margin-left: 375px;
 }
 
 .header-ul {
@@ -163,7 +167,6 @@ html, body {
 }
 
 .header__icon-profile {
-    margin-left: 40px;
     height: 28px;
     width: 28px;
 }
@@ -253,6 +256,11 @@ html, body {
 .section-about-container-img {
     gap: 25px;
     margin-bottom: 35px;
+}
+
+.about__arrow-left,
+.about__arrow-right {
+    display: none;
 }
 
 .display-none {
@@ -1026,6 +1034,37 @@ label {
     }
 }
 
+@media screen and (min-width: 769px) and (max-width: 1039px) {
+    .section-about_flex-row {
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media screen and (min-width: 639px) and (max-width: 768px) {
+    .section-about-container-img {
+        width: 614px;
+    }
+    
+    .section-about_flex-space-between {
+        justify-content: space-between;
+    }
+
+    .section-about_flex-row {
+        flex-direction: row;
+    }
+
+    .about-img-2-3 {
+        display: none;
+    }
+    
+    .about__arrow-left,
+    .about__arrow-right {
+        display: block;
+        margin-top: 43px;
+    }
+}
+
 @media screen and (min-width: 639px) and (max-width: 1040px) {
     .body_container-desktop {
         min-height: 100vh;
@@ -1053,9 +1092,7 @@ label {
     .box-pagination-4-5 {
         display: flex;
     }
-    .about-img-2-3 {
-        display: none;
-    }
+
     /* FAVORITES */
     .section-favorites {
         padding-top: 20px;
