@@ -1087,7 +1087,7 @@ label {
 
     .header-ul {
         justify-content: space-between;
-        margin-top: 10px;
+        /* margin-top: 10px; */
         height: 370px;
         align-items: center;
         /* gap: 30px; */
