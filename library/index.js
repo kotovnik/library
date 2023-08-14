@@ -20,7 +20,7 @@ navMenuLink.forEach(function (link) {
 
 // клик мимо меню (другая область и исключение)
 document.addEventListener("click", function (link) {
-    if (!link.target.classList.contains('humburger-menu') && !link.target.closest('header-ul')) {
+    if (!link.target.classList.contains('humburger-menu') && !link.target.classList.contains('humburger-span') && !link.target.closest('header-ul')) {
     burgerClick.classList.remove('active');
 	navMenu.classList.remove('open');
     document.body.classList.remove("hidden");
