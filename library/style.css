@@ -714,7 +714,7 @@ html, body {
     text-align: center;
 }
 
-.check-card__p {
+.check-card__h3 {
     color: var(--color-black);
     font-family: "Inter";
     font-size: 30px;
@@ -742,7 +742,7 @@ html, body {
     text-align: left;
 }
 
-.box-check-card__p {
+.box-check-card__legend {
     color: var(--color-black);
     font-family: "Forum";
     font-size: 30px;

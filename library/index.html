@@ -509,21 +509,21 @@
             wrapper-digital-cards_flex-space-between">
                 <div class="wrapper-check-card
                 flex-wrapper_column">
-                    <p class="check-card__p">Find your Library card</p>
-                    <div class="conteiner-check-card">
+                    <h3 class="check-card__h3">Find your Library card</h3>
+                    <form class="conteiner-check-card" name="check-library-card" method="POST" action="/feedback.php">
                         <div class="box-check-card">
-                            <p class="box-check-card__p">Brooklyn Public Library</p>
-                            <form class="box-check__form">
+                            <legend class="box-check-card__legend">Brooklyn Public Library</legend>
+                            <div class="box-check__form">
                                 <label for="name"></label>
                                 <input class="box-check__form-input" type="text" id="name" placeholder="Reader's name">   
-                            </form>
-                            <form class="box-check__form">
+                            </div>
+                            <div class="box-check__form">
                                 <label for="number"></label>
-                                <input class="box-check__form-input" type="text" id="number" placeholder="Card number">   
-                            </form>
+                                <input class="box-check__form-input" type="text" id="number" placeholder="Card number" maxlength="9">   
+                            </div>
                         </div>
-                        <button class="box-check-card__button">Check the card</button>
-                    </div>
+                        <input type="submit" name="check-btn" value="Check the card" class="box-check-card__button"></input>
+                    </form>
                 </div>
                 <div class="wrapper-login-card
                 flex-wrapper_column">
