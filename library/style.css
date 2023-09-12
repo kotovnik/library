@@ -1021,10 +1021,10 @@ label {
         min-height: 837px;
     }
 
-    .section-about_flex-row {
+    /* .section-about_flex-row {
         justify-content: center;
         flex-wrap: wrap;
-    }
+    } */
 
     .wrapper-books-card_flex-row {
         flex-direction: column;
@@ -1033,11 +1033,19 @@ label {
 
     .section-about-container-img {
         max-width: 1400px;
+        
     }
 
     .about-img {
         max-width: 100%;
     }
+    .about-img-3 {
+        display: none;
+    }
+    .box-pagination-4-5 {
+        display: flex;
+    }
+
 }
 
 /* !!! */
@@ -1146,9 +1154,9 @@ label {
     
 
     /* ABOUT */
-    .section-about_flex-row {
+    /* .section-about_flex-row {
         flex-direction: column;
-    }
+    } */
 
     .section-about-container-img {
         margin-bottom: 20px;
@@ -1156,6 +1164,10 @@ label {
     
     .box-pagination-4-5 {
         display: flex;
+    }
+
+    .about-img-3 {
+        display: none;
     }
 
     /* FAVORITES */
@@ -1248,9 +1260,9 @@ label {
         justify-content: space-between;
     }
 
-    .section-about_flex-row {
+    /* .section-about_flex-row {
         flex-direction: row;
-    }
+    } */
 
     .about-img-2-3 {
         display: none;
@@ -1263,7 +1275,7 @@ label {
     }
 }
 
-@media screen and (min-width: 639px) and (max-width: 800px) {
+@media screen and (max-width: 980px) {
     .about-img-2-3 {
         display: none;
     }
